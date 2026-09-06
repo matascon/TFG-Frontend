@@ -19,7 +19,7 @@ const Favorites = () => {
       try {
         setLoading(true);
         const res = await fetch(
-          "https://api-project-jani-and-mat.com/api/customer/getFavorites",
+          "https://tfg-backend-production-78e0.up.railway.app/api/customer/getFavorites",
           {
             headers: { Authorization: `Bearer ${user.token}` },
           },
@@ -39,7 +39,7 @@ const Favorites = () => {
     e.preventDefault();
     try {
       const res = await fetch(
-        `https://api-project-jani-and-mat.com/api/customer/removeFromFavorite/${tripId}`,
+        `https://tfg-backend-production-78e0.up.railway.app/api/customer/removeFromFavorite/${tripId}`,
         {
           method: "DELETE",
           headers: { Authorization: `Bearer ${user.token}` },

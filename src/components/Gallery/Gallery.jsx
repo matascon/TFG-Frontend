@@ -10,7 +10,7 @@ const Gallery = () => {
     const fetchImages = async () => {
       try {
         const res = await fetch(
-          "https://api-project-jani-and-mat.com/api/general/getRandomImages/9",
+          "https://tfg-backend-production-78e0.up.railway.app/api/general/getRandomImages/9",
         );
         const data = await res.json();
         setImages(data.data);

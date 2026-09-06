@@ -21,7 +21,7 @@ const MyTrips = () => {
 
       try {
         const res = await fetch(
-          "https://api-project-jani-and-mat.com/api/customer/getBookings",
+          "https://tfg-backend-production-78e0.up.railway.app/api/customer/getBookings",
           {
             headers: { Authorization: `Bearer ${user.token}` },
           },
@@ -48,7 +48,7 @@ const MyTrips = () => {
 
     try {
       const res = await fetch(
-        `https://api-project-jani-and-mat.com/api/customer/removeBooking/${tripToCancel}`,
+        `https://tfg-backend-production-78e0.up.railway.app/api/customer/removeBooking/${tripToCancel}`,
         {
           method: "DELETE",
           headers: { Authorization: `Bearer ${user.token}` },

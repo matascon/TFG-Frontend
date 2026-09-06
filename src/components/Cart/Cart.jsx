@@ -32,7 +32,7 @@ const Cart = () => {
       try {
         setLoading(true);
         const res = await fetch(
-          "https://api-project-jani-and-mat.com/api/customer/getCart",
+          "https://tfg-backend-production-78e0.up.railway.app/api/customer/getCart",
           {
             headers: { Authorization: `Bearer ${user.token}` },
           },
@@ -53,7 +53,7 @@ const Cart = () => {
     e.preventDefault();
     try {
       const res = await fetch(
-        `https://api-project-jani-and-mat.com/api/customer/removeFromCart/${tripId}`,
+        `https://tfg-backend-production-78e0.up.railway.app/api/customer/removeFromCart/${tripId}`,
         {
           method: "DELETE",
           headers: { Authorization: `Bearer ${user.token}` },

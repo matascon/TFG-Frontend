@@ -3,7 +3,7 @@ import { useNavigate } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 import "./AuthForm.css";
 
-const API_BASE = "https://api-project-jani-and-mat.com";
+const API_BASE = "https://tfg-backend-production-78e0.up.railway.app";
 
 function AuthForm({ isLogin, title, buttonText }) {
   const navigate = useNavigate();

@@ -31,7 +31,7 @@ const CardProduct = () => {
       return;
     }
     try {
-      const url = `https://api-project-jani-and-mat.com/api/customer/addToFavorite/${id}`;
+      const url = `https://tfg-backend-production-78e0.up.railway.app/api/customer/addToFavorite/${id}`;
       const res = await fetch(url, {
         method: "POST",
         headers: {
@@ -54,7 +54,7 @@ const CardProduct = () => {
       return;
     }
     try {
-      const url = `https://api-project-jani-and-mat.com/api/customer/addToCart/${id}`;
+      const url = `https://tfg-backend-production-78e0.up.railway.app/api/customer/addToCart/${id}`;
       const res = await fetch(url, {
         method: "POST",
         headers: {
@@ -75,7 +75,7 @@ const CardProduct = () => {
     const fetchTripById = async () => {
       try {
         setLoading(true);
-        const url = `https://api-project-jani-and-mat.com/api/general/getTrip/${id}`;
+        const url = `https://tfg-backend-production-78e0.up.railway.app/api/general/getTrip/${id}`;
         const res = await fetch(url);
         const json = await res.json();
         const trip = json.data;

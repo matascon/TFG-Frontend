@@ -3,7 +3,7 @@ import { useState, useEffect } from "react";
 import { useParams, Link } from "react-router-dom";
 import { useAuth } from "../../context/AuthContext";
 
-const API_BASE = "https://api-project-jani-and-mat.com";
+const API_BASE = "https://tfg-backend-production-78e0.up.railway.app";
 
 function PaymentForm() {
   const { id } = useParams();

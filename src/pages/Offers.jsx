@@ -3,7 +3,7 @@ import AllDestinations from "../components/AllDestinations/AllDestinations";
 const Offers = () => {
   return (
     <AllDestinations
-      apiUrl="https://api-project-jani-and-mat.com/api/general/getDiscountTrips"
+      apiUrl="https://tfg-backend-production-78e0.up.railway.app/api/general/getDiscountTrips"
       showDiscount={true}
       showButton={false}
     />

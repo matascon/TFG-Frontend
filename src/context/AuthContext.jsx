@@ -1,6 +1,6 @@
 import { createContext, useContext, useState, useEffect } from "react";
 
-const API_URL = "https://api-project-jani-and-mat.com";
+const API_URL = "https://tfg-backend-production-78e0.up.railway.app";
 const AuthContext = createContext(null);
 
 export function AuthProvider({ children }) {

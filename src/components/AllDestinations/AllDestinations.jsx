@@ -31,7 +31,7 @@ const AllDestinations = ({
             pagesToFetch.map(async (p) => {
               try {
                 const res = await fetch(
-                  `https://api-project-jani-and-mat.com/api/general/getTrips/${p}`,
+                  `https://tfg-backend-production-78e0.up.railway.app/api/general/getTrips/${p}`,
                 );
                 const data = await res.json();
                 return data?.data || [];
@@ -54,7 +54,7 @@ const AllDestinations = ({
               if (trip.startDate && trip.discountPercentage) return trip;
 
               const detailRes = await fetch(
-                `https://api-project-jani-and-mat.com/api/general/getTrip/${trip.id}`,
+                `https://tfg-backend-production-78e0.up.railway.app/api/general/getTrip/${trip.id}`,
               );
               const detailData = await detailRes.json();
               return { ...detailData.data, ...trip };

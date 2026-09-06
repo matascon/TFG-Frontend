@@ -9,7 +9,7 @@ const GuidesTeam = () => {
     const getGuides = async () => {
       try {
         const response = await fetch(
-          "https://api-project-jani-and-mat.com/api/general/getGuides",
+          "https://tfg-backend-production-78e0.up.railway.app/api/general/getGuides",
         );
         const result = await response.json();
 

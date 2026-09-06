@@ -1,7 +1,7 @@
 import { useState } from "react";
 import "./Form.css";
 
-const API_URL = "https://api-project-jani-and-mat.com";
+const API_URL = "https://tfg-backend-production-78e0.up.railway.app";
 
 const Form = () => {
   const [formData, setFormData] = useState({
